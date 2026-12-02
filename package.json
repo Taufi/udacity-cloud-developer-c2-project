@@ -30,6 +30,6 @@
   "dependencies": {
     "express": "^5.2.0",
     "is-image-url": "^1.1.8",
-    "jimp": "^1.6.1"
+    "jimp": "^1.7.0"
   }
 }
